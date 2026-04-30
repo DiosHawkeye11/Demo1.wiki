@@ -241,7 +241,7 @@ Para la parte de la interfaz los resultados son las imagenes procesadas y el res
 
 <img width="296" height="300" alt="image" src="https://github.com/user-attachments/assets/301a7f20-24da-47ba-b974-9324aa0913dc" />
 
-Toda esta informacion, incluyendo el path donde se almacenan las imagenes generadas, son guardadas en ExecutionConfig en la const execute:
+Toda esta informacion, incluyendo el path donde se almacenan las imagenes generadas, son guardadas en ExecutionConfig en la const execution:
 ```
         const execution = {
           kernelGray,
@@ -253,8 +253,9 @@ Toda esta informacion, incluyendo el path donde se almacenan las imagenes genera
 
         setExecutionConfig(execution);
 ```
+(Esta const esta dentro de la const execute que se presneto anteriormente)
 
-Y mostrado en el archivo ImageProcessor.tsx:
+Y mostrado en la UI desde el archivo ImageProcessor.tsx:
 ```
 {executionConfig && (
               <section className="rounded-3xl border border-slate-700 bg-slate-900 p-6 shadow-xl shadow-black/10">
